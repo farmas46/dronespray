@@ -18,7 +18,7 @@ Static, multilingual catalogue site for DroneSpray pre-mixing systems for agricu
 - `src.html`: the whole site, one file. **Always edit this file.** It has one `<style>` block, the static header/footer markup and one `<script>` block.
 - `img/`: product photos (transparent WebP), logos (SVG).
 - `fonts/`: self-hosted WOFF (Manrope, Inter Tight, Commissioner), Greek + Latin subset.
-- `files/DroneSpray-Catalogue-2026.pdf`: catalogue offered for download.
+- `files/DroneSpray-Catalogue-2026.pdf`: catalogue offered for download. Replaced 2026-11-29 with the owner's new 9-page English catalogue (6 models: DS200, DS200 Cone, DS300, DS400, DS420, DS600; the owner chose to leave out DS500, DS110 and Pre-Mixer). Before publishing: 220 V changed to 230 V and dronespray@outlook.com.gr removed (glyphs copied from the PDF itself with PyMuPDF in `~/.local/pdfenv`), images re-encoded 16 MB → 1.9 MB. Weights in it (DS200 100 kg, DS300 120 kg) are the correct ones; the site was changed to match.
 - `tools/prod.py`: **production build** → `dist/`. This is what goes online (GitHub / Netlify).
   - Re-encodes images to WebP with 400/800 px versions for `srcset`.
   - Converts fonts to WOFF2.
