@@ -917,6 +917,13 @@ dialog img{display:block;border-radius:10px;max-height:calc(100vh - 80px);max-wi
 #vbox-prev{left:12px}#vbox-next{right:12px}
 #vbox .box-nav{top:calc(50% - 20px)}
 @media (max-width:600px){#vbox{padding:10px 10px 12px}#vbox video{height:calc(100vh - 130px)}#vbox-prev{left:6px}#vbox-next{right:6px}}
+/* Photo and video windows: no frame, just the picture and the arrows (owner, 2026-11-29) */
+#box:not(.zin),#vbox{background:none;padding:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;overflow:visible}
+#box:not(.zin) img{box-shadow:0 24px 70px rgba(0,0,0,.35)}
+#vbox{width:fit-content}
+#vbox video{box-shadow:0 24px 70px rgba(0,0,0,.35)}
+#vbox-t{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+#box::backdrop,#vbox::backdrop{background:rgba(28,31,27,.72)}
 </style>
 
 <div class="masthead"><div class="wrap">
@@ -1258,7 +1265,7 @@ document.addEventListener('click',e=>{const l=e.target.closest('[data-lang]');if
   const bn=e.target.closest('.box-nav');if(bn){boxGo(bn.id==='box-next'?1:-1);return}
   const gn=e.target.closest('[data-gn]');if(gn){const rr=$('phr'),it=rr&&rr.querySelector('.phg-item');if(it)rr.scrollBy({left:(it.getBoundingClientRect().width+16)*+gn.dataset.gn,behavior:'smooth'});return}
   const z=e.target.closest('[data-zoom]');if(z){BOXSET=z.dataset.set?[...document.querySelectorAll(`[data-set="${z.dataset.set}"]`)].map(x=>x.dataset.zoom):[];BOXI=Math.max(0,BOXSET.indexOf(z.dataset.zoom));BOXPG=false;$('box').classList.toggle('multi',BOXSET.length>1);$('box-img').src=z.dataset.zoom;boxCount();$('box').showModal();return}
-  if(e.target.closest('#box-close')){$('box').close();$('box').classList.remove('zin');return}
+  if(e.target.closest('#box-close')||e.target.id==='box'){$('box').close();$('box').classList.remove('zin');return}
   if(e.target.id==='box-img'){$('box').classList.toggle('zin');return}
   const a=e.target.closest('a[data-r],a[href^="#"]');if(a){if(a.dataset.product)form.product=a.dataset.product;if(a.dataset.country){form.country=a.dataset.country;form.msg=T[lang].nw.msg(a.dataset.country)}if(a.dataset.subject!==undefined)form.subject=a.dataset.subject;formState=null;
     $('nav').dataset.open='false';$('menu').setAttribute('aria-expanded','false');if(a.getAttribute('href')===location.hash){e.preventDefault();render(true)}}
