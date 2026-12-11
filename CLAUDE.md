@@ -97,6 +97,7 @@ Optionally also run `python tools/build.py`.
 - Slogan "Engineered for drone spraying" in lowercase.
 - Language switcher is plain text `ΕΛ | EN | ES | IT | FR` with a yellow underline.
 - Every machine's specs show CE | UKCA.
+- Page width (owner's request 2026-12-11, "fill the laptop screen"): `.wrap` is 1200px, but on screens ≥1300px a media block at the end of the CSS widens it to `max(1200px, min(1680px, 100vw - 128px))`. In that block: model cards `.pzt` show about 3.8 per row (clamp 340–460px), gallery photos `.phg-item` about 2.4 per row, and the home title `.hero-bar h1` stays at 470px so it keeps its 2 lines. Phones and tablets are unchanged.
 - Do not add "how it works" sections or hero stats; the owner removed them as clutter.
 - Home top (approved 2026-11-23, after several rejected tries: text bullets, a centered layout): title left in Manrope 800 capitals, 2 lines; the short `HX[lang].lead` line under it on screens ≥1100 px; under the buttons the CE | UKCA marks (`.hb-cert`, drawn as inline SVG + text, not an image). On mobile only the marks are added, centred.
 - Wording the owner chose:
