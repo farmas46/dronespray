@@ -927,8 +927,8 @@ dialog img{display:block;border-radius:10px;max-height:calc(100vh - 80px);max-wi
 #box::backdrop,#vbox::backdrop{background:rgba(28,31,27,.72)}
 /* Wide screens (laptops 1300px+): use the screen width, up to 1680px */
 @media (min-width:1300px){.wrap{max-width:max(1200px,min(1680px,calc(100vw - 128px)))}.pzt{flex:0 0 clamp(340px,calc((100% - 48px)/3.8),460px)}.phg-item{flex-basis:calc((100% - 32px)/2.4)}.hero-bar h1{max-width:470px}}
-/* Home top bigger on wide screens (owner's choice "B", 2026-12-11): text half, photo half; title keeps 2 lines (16.3em) */
-@media (min-width:1300px){.hero.hero-c .wrap{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}.hero-c .hero-bar{gap:38px}.hb-eye{font-size:.95rem;margin-bottom:-16px}.hero-c h1{font-size:clamp(1.8rem,2.3vw,2.7rem);max-width:16.3em}.hero-c .hb-lead{font-size:1.38rem;max-width:32em}.hero-c .btn-row{gap:16px}.hero-c .btn-row .btn{font-size:1.1rem;padding:17px 30px}.hb-cert{padding-top:26px}.hb-cert img{height:68px}}
+/* Home top bigger on wide screens (owner's choice "B", 2026-12-11; photo bigger 2026-12-12): text 5fr, photo 7fr, photo height fits the screen; title keeps 2 lines (16.3em) */
+@media (min-width:1300px){.hero.hero-c .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px}.hero-c .hero-bar{gap:38px}.hb-eye{font-size:.95rem;margin-bottom:-16px}.hero-c h1{font-size:clamp(1.8rem,2.1vw,2.5rem);max-width:16.3em}.hero-c .hs{height:min(620px,37vw,max(440px,100vh - 280px))}.hero-c .hb-lead{font-size:1.38rem;max-width:32em}.hero-c .btn-row{gap:16px}.hero-c .btn-row .btn{font-size:1.1rem;padding:17px 30px}.hb-cert{padding-top:26px}.hb-cert img{height:68px}}
 </style>
 
 <div class="masthead"><div class="wrap">
