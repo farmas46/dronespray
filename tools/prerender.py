@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, 'dist')
 SITE = 'https://www.dronespray-premixingsystems.com'
 PORT = 8137
-LANGS = ['el', 'en', 'es', 'it', 'fr', 'de', 'ro']
+LANGS = ['el', 'en', 'es', 'it', 'fr', 'de', 'ro', 'bg']
 VIEWS = ['home', 'ds600', 'ds500', 'ds420', 'ds400', 'ds300', 'ds200', 'ds200c', 'ds110', 'pm20',
          'accessories', 'dealers', 'network', 'contact', 'privacy', 'why'] + ['acc-' + a for a in (
          'pm2637', 'pm2545', 'pm2540', 'fm1', 'pdr', 'reel', 'panel', 'led', 'nozzle', 'lidmix', 'dpump',

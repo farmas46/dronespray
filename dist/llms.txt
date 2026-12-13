@@ -2,7 +2,7 @@
 
 > DroneSpray makes pre-mixing and refilling systems for agricultural spraying drones: units that prepare the spray solution in the field and refill the drone in minutes. Made by FARMA Kyratsas Agricultural Machinery (FARMA Κυράτσας Γεωργικά Μηχανήματα Ε.Ε.) in Larissa, Greece. CE and UKCA certified. Sold in Greece and exported across Europe through a partner network.
 
-Website: https://www.dronespray-premixingsystems.com/ (Greek, English, German, Spanish, Italian, French; choose the language at the top right)
+Website: https://www.dronespray-premixingsystems.com/ (Greek, English, German, Spanish, Italian, French, Romanian, Bulgarian; choose the language at the top right)
 Catalogue (PDF): https://www.dronespray-premixingsystems.com/files/DroneSpray-Catalogue-2026.pdf
 Contact: +30 2410 622500 · WhatsApp +30 698 325 4053 · info@farma.com.gr ·Monday to Friday, 09:00 to 17:00
 Address: 3rd km Larissa – Karditsa road, 41500 Larissa, Greece
@@ -23,14 +23,14 @@ All units have a polyethylene tank on a metal frame, continuous dual agitation, 
 
 ## Pages
 
-Every page exists in seven languages: Greek at the root, the others under /en/, /de/, /es/, /it/, /fr/, /ro/.
+Every page exists in eight languages: Greek at the root, the others under /en/, /de/, /es/, /it/, /fr/, /ro/, /bg/.
 
 - Models: https://www.dronespray-premixingsystems.com/en/ (overview), https://www.dronespray-premixingsystems.com/en/ds600/, https://www.dronespray-premixingsystems.com/en/ds500/, https://www.dronespray-premixingsystems.com/en/ds420/, https://www.dronespray-premixingsystems.com/en/ds400/, https://www.dronespray-premixingsystems.com/en/ds300/, https://www.dronespray-premixingsystems.com/en/ds200/, https://www.dronespray-premixingsystems.com/en/ds200c/, https://www.dronespray-premixingsystems.com/en/ds110/, https://www.dronespray-premixingsystems.com/en/pm20/
 - Accessories: https://www.dronespray-premixingsystems.com/en/accessories/
 - Become a dealer: https://www.dronespray-premixingsystems.com/en/dealers/
 - Partner network: https://www.dronespray-premixingsystems.com/en/network/
 - Contact: https://www.dronespray-premixingsystems.com/en/contact/
-- Greek: https://www.dronespray-premixingsystems.com/ds600/ · German: https://www.dronespray-premixingsystems.com/de/ds600/ · Spanish: https://www.dronespray-premixingsystems.com/es/ds600/ · Italian: https://www.dronespray-premixingsystems.com/it/ds600/ · French: https://www.dronespray-premixingsystems.com/fr/ds600/ · Romanian: https://www.dronespray-premixingsystems.com/ro/ds600/
+- Greek: https://www.dronespray-premixingsystems.com/ds600/ · German: https://www.dronespray-premixingsystems.com/de/ds600/ · Spanish: https://www.dronespray-premixingsystems.com/es/ds600/ · Italian: https://www.dronespray-premixingsystems.com/it/ds600/ · French: https://www.dronespray-premixingsystems.com/fr/ds600/ · Romanian: https://www.dronespray-premixingsystems.com/ro/ds600/ · Bulgarian: https://www.dronespray-premixingsystems.com/bg/ds600/
 
 ## Warranty and delivery
 
